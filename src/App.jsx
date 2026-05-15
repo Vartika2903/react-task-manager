@@ -15,6 +15,7 @@ function App() {
   const [category, setCategory] = useState("");
   const [priority, setPriority] = useState("");
   const [filter, setFilter] = useState("all");
+  const [isDark, setIsDark] = useState(false);
 
   const categories = [
     {
@@ -99,9 +100,15 @@ function App() {
     },
   ];
 
+  const toggleTheme = () => {
+    setIsDark(!isDark);
+  };
+
   return (
-    <div className="bg-[#F6F7FB]  min-h-screen m-auto    ">
-      <Header />
+    <div
+      className={`${isDark ? "dark" : ""} min-h-screen bg-[#F6F7FB]  m-auto dark:bg-[#0b1326] transition-colors duration-500`}
+    >
+      <Header toggleTheme={toggleTheme} isDark={isDark} />
 
       {testData.map((item, idx) => (
         <ProgressSection

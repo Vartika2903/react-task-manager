@@ -18,8 +18,8 @@ function TaskCard({ task, deleteTask, completeTask }) {
       lg:w-[60%]
       m-auto
       mb-2
-       group bg-white rounded-2xl p-4 shadow-sm transition-all
-  duration-200
+       group bg-white dark:bg-gray-800 rounded-2xl p-4 shadow-sm 
+ 
   hover:-translate-y-1
   hover:scale-[1.0]
   hover:shadow-md"
@@ -27,7 +27,7 @@ function TaskCard({ task, deleteTask, completeTask }) {
       <div className=" flex justify-between items-center">
         <div className="flex gap-3 items-center">
           <button
-            className="w-6 h-6 border-2 border-gray-500 rounded-md flex items-center justify-center cursor-pointer  group-hover:border-teal-700 "
+            className="w-6 h-6 border-2 border-gray-500 rounded-md flex items-center justify-center cursor-pointer group-hover:border-teal-700 "
             onClick={() => completeTask(task.id)}
           >
             {task.completed && (
@@ -40,8 +40,9 @@ function TaskCard({ task, deleteTask, completeTask }) {
           
           text-[15px]
           font-medium
-          transition
-          ${task.completed ? "text-gray-500 line-through opacity-80" : "text-gray-700 "}
+          
+          
+          ${task.completed ? "text-gray-500 dark:text-gray-400 line-through opacity-80" : "text-gray-700 dark:text-white "}
             `}
             >
               {task.text}
@@ -65,7 +66,7 @@ function TaskCard({ task, deleteTask, completeTask }) {
         </div>
 
         <button
-          className="opacity-0 group-hover:opacity-100 transition duration-400 hover:text-red-600 cursor-pointer"
+          className="opacity-0 group-hover:opacity-100 transition duration-400 dark:text-white dark:hover:text-red-400 hover:text-red-600 cursor-pointer"
           onClick={() => deleteTask(task.id)}
         >
           <BsTrash3 size={18} />

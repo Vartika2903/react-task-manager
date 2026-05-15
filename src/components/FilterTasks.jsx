@@ -8,7 +8,7 @@ function FilterTasks({ activeFilter, setFilter }) {
         <button
           className={`rounded-full py-1 px-5  text-white cursor-pointer
              hover:bg-teal-700
-            ${activeFilter == "all" ? "bg-teal-700" : "bg-gray-400"}`}
+            ${activeFilter == "all" ? "bg-teal-700" : "bg-gray-400 dark:bg-gray-800"}`}
           onClick={() => setFilter("all")}
         >
           All
@@ -16,7 +16,7 @@ function FilterTasks({ activeFilter, setFilter }) {
         <button
           className={`rounded-full py-1 px-4  text-white cursor-pointer
             hover:bg-teal-700
-            ${activeFilter == "active" ? "bg-teal-700" : "bg-gray-400"}
+            ${activeFilter == "active" ? "bg-teal-700" : "bg-gray-400 dark:bg-gray-800"}
             `}
           onClick={() => setFilter("active")}
         >
@@ -25,7 +25,7 @@ function FilterTasks({ activeFilter, setFilter }) {
         <button
           className={`rounded-full py-1 px-4  text-white cursor-pointer
              hover:bg-teal-700
-            ${activeFilter == "completed" ? "bg-teal-700" : "bg-gray-400"}
+            ${activeFilter == "completed" ? "bg-teal-700" : "bg-gray-400 dark:bg-gray-800"}
             `}
           onClick={() => setFilter("completed")}
         >

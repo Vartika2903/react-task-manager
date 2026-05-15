@@ -32,12 +32,14 @@ function ProgressSection({
     <div className="  w-full md:w-full lg:w-[60%] m-auto  p-4">
       <div className="flex justify-between item-center relative">
         <div>
-          <h2 className="text-xl font-bold">Hello,{user}</h2>
-          <p className="mb-2 text-sm text-gray-700">
+          <h2 className="text-xl font-bold dark:text-white">Hello,{user}</h2>
+          <p className="mb-2 text-sm text-gray-700 dark:text-white">
             You've completed {completedTask} of {totalTasks} tasks today.
           </p>
         </div>
-        <span className="absolute bottom-0 right-0">{progress}%</span>
+        <span className="absolute bottom-0 right-0 dark:text-white">
+          {progress}%
+        </span>
       </div>
       <div>
         <div style={containerStyle}>

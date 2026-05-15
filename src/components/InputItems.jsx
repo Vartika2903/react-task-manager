@@ -10,17 +10,17 @@ function InputItems({
   categories,
 }) {
   return (
-    <div className="w-[90%] md:w-[80%] lg:w-[60%] m-auto bg-white mb-3 p-5 rounded-2xl ">
+    <div className="w-[90%] md:w-[80%] lg:w-[60%] m-auto bg-white dark:dark:bg-gray-800 mb-3 p-5 rounded-2xl ">
       <input
         value={input}
         onChange={(e) => setInput(e.target.value)}
-        className="bg-[#f1f5f9] p-5 w-full rounded-2xl mb-4"
+        className="bg-[#f1f5f9] p-5 w-full rounded-2xl mb-4 dark:bg-gray-700 dark:text-white "
         type="text"
         placeholder="What need to be done?"
       />
       {/* Category section */}
       <div className="flex gap-3 mb-3 flex-wrap">
-        <span className="text-sm text-gray-800">Category:</span>
+        <span className="text-sm text-gray-800 dark:text-white">Category:</span>
 
         {categories.map((cat, index) => (
           <CategoryButton
@@ -49,7 +49,7 @@ function InputItems({
           </button>
         </div> */}
         <button
-          className="bg-[#00685f] text-white px-3 py-1 rounded-xl"
+          className="bg-[#00685f] dark:bg-[#57f1db] text-white  px-3 py-1 rounded-xl dark:text-black"
           onClick={addTask}
         >
           Add Task
