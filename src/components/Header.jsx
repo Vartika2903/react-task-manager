@@ -11,7 +11,10 @@ function Header({ toggleTheme, isDark }) {
         CalmFocus
       </h1>
       <div className="flex  gap-2 lg:gap-3  mr-1 lg:mr-2 p-3">
-        <button onClick={toggleTheme}>
+        <button
+          onClick={toggleTheme}
+          className="hover:bg-gray-300 dark:hover:bg-gray-600 p-1.5 rounded-2xl cursor-pointer"
+        >
           {isDark ? (
             <span className="text-lg text-white">
               <MdWbSunny />
@@ -27,7 +30,7 @@ function Header({ toggleTheme, isDark }) {
             <IoSettingsOutline />
           </span>
         </button> */}
-        <button>
+        <button className="hover:bg-gray-300 dark:hover:bg-gray-600 p-1.5 rounded-2xl">
           <span className="text-lg dark:text-white">
             <CgProfile />
           </span>

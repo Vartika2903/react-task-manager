@@ -15,7 +15,10 @@ function App() {
   const [category, setCategory] = useState("");
   const [priority, setPriority] = useState("");
   const [filter, setFilter] = useState("all");
-  const [isDark, setIsDark] = useState(false);
+  const [isDark, setIsDark] = useState(() => {
+    const savedTheme = localStorage.getItem("isDark");
+    return savedTheme ? JSON.parse(savedTheme) : "";
+  });
 
   const categories = [
     {
@@ -38,7 +41,8 @@ function App() {
 
   useEffect(() => {
     localStorage.setItem("tasks", JSON.stringify(tasks));
-  }, [tasks]);
+    localStorage.setItem("isDark", JSON.stringify(isDark));
+  }, [tasks, isDark]);
 
   // function to add tasks
   const addTask = () => {

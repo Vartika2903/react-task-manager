@@ -27,7 +27,10 @@ function InputItems({
             key={index}
             categoryName={cat.name}
             color={cat.color}
-            onClick={() => setCategory(cat.name)}
+            onClick={() => {
+              if (input.trim() == "") return;
+              setCategory(cat.name);
+            }}
             activeCategory={category}
           />
         ))}
